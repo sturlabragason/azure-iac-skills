@@ -1,0 +1,12 @@
+[
+  {"query": "Review step 47 of the infra runbook.", "should_trigger": true},
+  {"query": "Work on P18 from the master execution runbook.", "should_trigger": true},
+  {"query": "Start a runbook for moving our apps to managed identity, one step per PR.", "should_trigger": true},
+  {"query": "Is the infra runbook still true? Check the done rows against the builds.", "should_trigger": true},
+  {"query": "Take the next runbook step while we wait for the apply logs.", "should_trigger": true},
+  {"query": "Which private DNS zone does Key Vault use?", "should_trigger": false},
+  {"query": "Write a KQL query for function errors.", "should_trigger": false},
+  {"query": "Run terraform fmt on this module.", "should_trigger": false},
+  {"query": "Write the on-call runbook for the payments service outage.", "should_trigger": false},
+  {"query": "Summarize this meeting transcript.", "should_trigger": false}
+]

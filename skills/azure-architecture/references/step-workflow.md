@@ -90,11 +90,15 @@ Before phase A of the first change, when the work spans repos or has gated depen
 
    Ask for `[AS-IS]`/`[TO-BE]`/`[DELTA]`, findings with file:line, and a verdict. Fix every
    finding or answer it with evidence.
-5. **Docs pass** in the same worktree: [docs-truth.md](docs-truth.md) section 4. Diagrams that
+5. **Docs pass** in the same worktree, by `azure-docs-keeper` after the writer hands back: [docs-truth.md](docs-truth.md) section 4. Diagrams that
    show topology (subnets, private endpoints, DNS zones, compute counts, ingress and egress)
    change with the code; look at every rendered image before committing.
 
 ## Phase C: ship
+
+Steps 2 to 4 can be handed to `azure-release-operator`; the done line in step 5 to
+`azure-docs-keeper`.
+
 
 1. **Gate: show the commit message and PR text.** Plain language, under 4000 characters: what
    changed, what to expect during apply, post-apply checks, local checks, and a **Docs** list

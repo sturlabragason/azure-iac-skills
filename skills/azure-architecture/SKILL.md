@@ -6,7 +6,7 @@ description: "Entry point for Azure architecture work: workload or landing zone 
 # Azure architecture: the workflow
 
 One way of working for Azure changes, from "what should we build" to "it is live and proven".
-It chains the four topic skills and two agents. Each phase ends at a gate the user approves,
+It chains the four topic skills and four agents; `azure-runbook` runs many changes in sequence. Each phase ends at a gate the user approves,
 because the expensive mistakes (an apply that destroys, a secret that ships, a status that
 lies) are cheap to stop before the gate and costly after it.
 
@@ -16,7 +16,7 @@ lies) are cheap to stop before the gate and costly after it.
 | --- | --- |
 | "Design the Azure setup for X", "what should the landing zone look like" | Design (below), then the step workflow per change |
 | "Plan the move to managed identity across these repos" | [references/step-workflow.md](references/step-workflow.md), section Plan |
-| "Do step 12", "work on this infra change", pastes a runbook row | Step workflow phases A to C |
+| "Do step 12", "work on this infra change", pastes a runbook row | Step workflow phases A to C (with `azure-runbook` for the runbook row and tracker) |
 | "Review this design / this Terraform against CAF and WAF" | Audit only: dispatch `azure-auditor` per angle |
 | "We need the tenant admin to create the app registrations" | [references/admin-requests.md](references/admin-requests.md) |
 | A single narrow question (one DNS zone, one role name) | The matching topic skill directly, not this one |
@@ -64,6 +64,8 @@ Full detail in [references/step-workflow.md](references/step-workflow.md). In sh
 | --- | --- | --- |
 | `azure-architect` | Designs, plans, and writes IaC in the worktree it is given | Yes, one repo at a time |
 | `azure-auditor` | Reviews a diff or a live environment from one angle: `caf`, `security`, `network`, `observability`, `pipeline`, `data`, `live` | No, read-only |
+| `azure-docs-keeper` | Docs impact list, diagrams, READMEs, runbook row and done line, in the change's worktree | Docs only |
+| `azure-release-operator` | PR, pipeline watch, plan delta go/no-go, live evidence, failure reports to the writer | PR only |
 
 Give the auditor only the diff location and the criteria, not your reasoning, so it reviews the
 change rather than your argument for it. Run two or three angles in parallel on risky changes.
