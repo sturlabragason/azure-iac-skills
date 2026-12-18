@@ -1,0 +1,12 @@
+[
+  {"query": "Validate my Azure Terraform before I open the PR: fmt, validate, tflint, trivy, tests.", "should_trigger": true},
+  {"query": "Is this terraform plan safe to apply? It shows 2 to destroy.", "should_trigger": true},
+  {"query": "Which of these Checkov findings are false positives with azurerm 5?", "should_trigger": true},
+  {"query": "How should I split this Azure Terraform repo into modules and environment roots?", "should_trigger": true},
+  {"query": "Run a Bicep what-if and tell me if anything gets replaced.", "should_trigger": true},
+  {"query": "Which private DNS zones does Key Vault need?", "should_trigger": false},
+  {"query": "Write the APIM policy for managed identity to Azure OpenAI.", "should_trigger": false},
+  {"query": "Review this Go pull request for race conditions.", "should_trigger": false},
+  {"query": "Set up alert tiers and action groups for the environment.", "should_trigger": false},
+  {"query": "Write a LinkedIn post about the launch.", "should_trigger": false}
+]

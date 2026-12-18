@@ -1,0 +1,12 @@
+[
+  {"query": "Design the subnets and private endpoints for a web app, Flex Consumption functions and Azure SQL.", "should_trigger": true},
+  {"query": "Which private DNS zones does a Foundry or Azure OpenAI private endpoint need?", "should_trigger": true},
+  {"query": "Should APIM be internal VNet injected or use a private endpoint in front of a private Foundry resource?", "should_trigger": true},
+  {"query": "The app resolves the SQL server to a public IP even though there is a private endpoint.", "should_trigger": true},
+  {"query": "We need a static outbound IP for partners to allow-list from App Service.", "should_trigger": true},
+  {"query": "Grant the function's managed identity access to Service Bus without connection strings.", "should_trigger": false},
+  {"query": "Triage these Checkov findings in our Terraform pipeline.", "should_trigger": false},
+  {"query": "Write a KQL query for function errors in the last hour.", "should_trigger": false},
+  {"query": "Configure port forwarding on a home router.", "should_trigger": false},
+  {"query": "Summarize this meeting transcript.", "should_trigger": false}
+]

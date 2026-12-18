@@ -1,0 +1,12 @@
+[
+  {"query": "Add diagnostic settings for every resource to the central Log Analytics workspace.", "should_trigger": true},
+  {"query": "Define Sev 0 to Sev 3 alerts and action groups for our App Service and Functions.", "should_trigger": true},
+  {"query": "Give me a KQL query for HTTP 5xx failures by route in the last hour.", "should_trigger": true},
+  {"query": "How do we propagate trace IDs from Front Door through the .NET app to the Python functions?", "should_trigger": true},
+  {"query": "Which log categories should be on for Front Door, SQL and Key Vault?", "should_trigger": true},
+  {"query": "Estimate the monthly Azure cost of this design.", "should_trigger": false},
+  {"query": "Lock down Storage with a private endpoint.", "should_trigger": false},
+  {"query": "Is this terraform plan safe to apply?", "should_trigger": false},
+  {"query": "Build a Grafana dashboard for the Kubernetes cluster.", "should_trigger": false},
+  {"query": "Draft a reply to the client email.", "should_trigger": false}
+]

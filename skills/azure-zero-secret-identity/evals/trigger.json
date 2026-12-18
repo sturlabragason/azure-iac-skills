@@ -1,0 +1,12 @@
+[
+  {"query": "How should the web app, APIM and Foundry authenticate to each other without any API keys?", "should_trigger": true},
+  {"query": "Plan moving our function apps off storage connection strings to managed identity without an outage.", "should_trigger": true},
+  {"query": "Write the APIM policy that validates the caller's Entra token and calls Azure OpenAI with its managed identity.", "should_trigger": true},
+  {"query": "Which roles does a user-assigned identity need for Service Bus and Key Vault, and how do we prove no secrets are left?", "should_trigger": true},
+  {"query": "Set up Easy Auth so only our web app's identity can call the AI functions.", "should_trigger": true},
+  {"query": "Which private DNS zones do I need for a Foundry private endpoint?", "should_trigger": false},
+  {"query": "Run fmt, validate and tflint on this Terraform repo before the PR.", "should_trigger": false},
+  {"query": "Add alerts for HTTP 5xx and dead-letter messages.", "should_trigger": false},
+  {"query": "Debug why the OIDC login in our internal portal returns 401.", "should_trigger": false},
+  {"query": "Write a README for this CLI.", "should_trigger": false}
+]

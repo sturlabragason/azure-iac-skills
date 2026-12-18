@@ -1,0 +1,3 @@
+# Local investigation notes; they name the source client. Never commit or publish.
+result-*.md
+.leakscan/

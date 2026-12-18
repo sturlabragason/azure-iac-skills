@@ -1,0 +1,14 @@
+[
+  {"query": "Design the Azure architecture for our new internal API: private only, no stored secrets, dev test and prod.", "should_trigger": true},
+  {"query": "Let's take step 7 of the infra runbook from review to done: add the Key Vault private endpoint.", "should_trigger": true},
+  {"query": "Plan the move of these three repos to managed identity on Azure as gated phases.", "should_trigger": true},
+  {"query": "Review our Azure landing zone design against CAF and Well-Architected before the client sees it.", "should_trigger": true},
+  {"query": "We need the tenant admin to create the Entra app registrations for the Azure rollout; write the requests.", "should_trigger": true},
+  {"query": "Run this Azure infra change end to end: plan, Terraform, review, apply check and live verification.", "should_trigger": true},
+  {"query": "Which private DNS zone does Azure Key Vault use?", "should_trigger": false},
+  {"query": "Write a KQL query for HTTP 5xx by route.", "should_trigger": false},
+  {"query": "Run terraform fmt and validate on this module.", "should_trigger": false},
+  {"query": "Design the AWS VPC for our new service.", "should_trigger": false},
+  {"query": "Draft a reply to the client email about the invoice.", "should_trigger": false},
+  {"query": "Estimate the monthly Azure cost of this App Service plan.", "should_trigger": false}
+]
